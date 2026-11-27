@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fish Business | Home Portal</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3f6f8;
+      color: #183044;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .portal {
+      width: 100%;
+      max-width: 680px;
+      background: white;
+      border-radius: 18px;
+      padding: 42px 32px;
+      box-shadow: 0 12px 35px rgba(0,0,0,0.08);
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .logo {
+      font-size: 48px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: #718096;
+      font-size: 14px;
+    }
+
+    .modules {
+      display: grid;
+      gap: 14px;
+    }
+
+    .module {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 20px;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      text-decoration: none;
+      color: inherit;
+      transition: 0.2s;
+    }
+
+    .module:hover {
+      border-color: #168b82;
+      background: #f5fbfa;
+      transform: translateY(-2px);
+    }
+
+    .module-icon {
+      font-size: 28px;
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      background: #e7f5f2;
+      border-radius: 12px;
+      flex-shrink: 0;
+    }
+
+    .module h2 {
+      font-size: 16px;
+      margin-bottom: 5px;
+    }
+
+    .module p {
+      font-size: 13px;
+      color: #718096;
+    }
+
+    .arrow {
+      margin-left: auto;
+      color: #168b82;
+      font-size: 22px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #a0aec0;
+      font-size: 12px;
+    }
+
+    @media (max-width: 480px) {
+      .portal {
+        padding: 30px 20px;
+      }
+      h1 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="portal">
+    <header class="header">
+      <div class="logo">🐟</div>
+      <h1>Fish Business</h1>
+      <p class="subtitle">Business Operations Portal</p>
+    </header>
+
+    <section class="modules">
+
+      <a class="module"
+         href="https://script.google.com/a/macros/ridenature.com/s/AKfycbxpJ-k67iWVVvYEOr87hvFqDxOYF0YyeU8XrRdTi6AJhtRUn-EXLZyuAbWEaGw3Vcb8Ww/exec?page=orders">
+        <div class="module-icon">📦</div>
+        <div>
+          <h2>Order Management</h2>
+          <p>View and manage customer orders</p>
+        </div>
+        <span class="arrow">›</span>
+      </a>
+
+      <a class="module"
+         href="https://script.google.com/a/macros/ridenature.com/s/AKfycbxpJ-k67iWVVvYEOr87hvFqDxOYF0YyeU8XrRdTi6AJhtRUn-EXLZyuAbWEaGw3Vcb8Ww/exec?page=payments">
+        <div class="module-icon">💳</div>
+        <div>
+          <h2>Pending Payment Manager</h2>
+          <p>Review pending customer payments</p>
+        </div>
+        <span class="arrow">›</span>
+      </a>
+
+      <a class="module"
+         href="https://script.google.com/a/macros/ridenature.com/s/AKfycbxpJ-k67iWVVvYEOr87hvFqDxOYF0YyeU8XrRdTi6AJhtRUn-EXLZyuAbWEaGw3Vcb8Ww/exec?page=customer">
+        <div class="module-icon">🛒</div>
+        <div>
+          <h2>Customer Order Form</h2>
+          <p>Open the customer ordering page</p>
+        </div>
+        <span class="arrow">›</span>
+      </a>
+
+    </section>
+
+    <footer>
+      Fish Business Portal · All rights reserved
+    </footer>
+  </main>
+</body>
+</html>
